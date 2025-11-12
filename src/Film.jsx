@@ -41,7 +41,7 @@ const Film = () => {
                     {/* <h2>{data.Year}</h2>
                     <h2>{data.Type}</h2> */}
                     {/* </div> */}
-                    <Link to={`/detail/${data.imdbID}`}><img src={data.Poster} className='w-[300px] h-[300px] rounded-lg object-cover transition-transform duration-300 ease-in-out hover:scale-110'/></Link>
+                    <Link to={`/detail/${data.imdbID}`}><img src={data.Poster} alt='' className='w-[300px] h-[300px] rounded-lg object-cover transition-transform duration-300 ease-in-out hover:scale-110'/></Link>
                 </div>
                 ))}
             </div>
